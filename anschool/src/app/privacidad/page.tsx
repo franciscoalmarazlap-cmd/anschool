@@ -6,8 +6,8 @@ const ES: SeccionLegal[] = [
   {
     titulo: '1. Responsable del tratamiento',
     parrafos: [
-      '[RESPONSABLE], con domicilio en [DOMICILIO], es responsable del tratamiento de tus datos personales conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares (LFPDPPP), su Reglamento y los lineamientos aplicables.',
-      'Contacto para asuntos de privacidad: [CORREO DE CONTACTO].'
+      'Francisco Almaraz Ocelo (A.N.A.H.I.), con domicilio conocido s/n, Barrio Bajo, Santa María Mazatla, Municipio de Jilotzingo, Estado de México, C.P. 54570 (cerca del Centro de Fe) (tel. +52 720 437 9680, https://anahi-green.vercel.app) es responsable del tratamiento de tus datos personales conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares (LFPDPPP), su Reglamento y los lineamientos aplicables.',
+      'Contacto para asuntos de privacidad: anahi.conecta.tecnologia@gmail.com.'
     ]
   },
   {
@@ -35,7 +35,7 @@ const ES: SeccionLegal[] = [
   {
     titulo: '4. Finalidades secundarias',
     parrafos: [
-      'Mejorar la plataforma con estadísticas agregadas y enviarte avisos del servicio. Puedes oponerte a las finalidades secundarias escribiendo a [CORREO DE CONTACTO]; esto no afecta el servicio.'
+      'Mejorar la plataforma con estadísticas agregadas y enviarte avisos del servicio. Puedes oponerte a las finalidades secundarias escribiendo a anahi.conecta.tecnologia@gmail.com; esto no afecta el servicio.'
     ]
   },
   {
@@ -51,14 +51,14 @@ const ES: SeccionLegal[] = [
     titulo: '6. Derechos ARCO y revocación',
     parrafos: [
       'Tienes derecho a Acceder, Rectificar, Cancelar u Oponerte al tratamiento de tus datos (derechos ARCO), así como a revocar tu consentimiento y limitar el uso o divulgación de tus datos.',
-      'Para ejercerlos envía tu solicitud a [CORREO DE CONTACTO] indicando tu nombre, correo de la cuenta, el derecho que deseas ejercer y una descripción clara de tu petición. Responderemos en los plazos que marca la ley.',
+      'Para ejercerlos envía tu solicitud a anahi.conecta.tecnologia@gmail.com indicando tu nombre, correo de la cuenta, el derecho que deseas ejercer y una descripción clara de tu petición. Responderemos en los plazos que marca la ley.',
       'Puedes eliminar tu cuenta en cualquier momento desde Perfil → Eliminar cuenta.'
     ]
   },
   {
     titulo: '7. Menores de edad',
     parrafos: [
-      'Preguntamos si eres mayor de edad. Si eres menor, puedes seguir usando el laboratorio; conservamos ese dato para cuidar tu experiencia. Recomendamos el acompañamiento de madre, padre o tutor, quienes pueden ejercer los derechos ARCO en tu nombre escribiendo a [CORREO DE CONTACTO].'
+      'Preguntamos si eres mayor de edad. Si eres menor, puedes seguir usando el laboratorio; conservamos ese dato para cuidar tu experiencia. Recomendamos el acompañamiento de madre, padre o tutor, quienes pueden ejercer los derechos ARCO en tu nombre escribiendo a anahi.conecta.tecnologia@gmail.com.'
     ]
   },
   {
@@ -75,7 +75,7 @@ const ES: SeccionLegal[] = [
   },
   {
     titulo: '10. Cambios al aviso',
-    parrafos: ['Publicaremos cualquier cambio en esta página. Última actualización: [FECHA].']
+    parrafos: ['Publicaremos cualquier cambio en esta página. Última actualización: 30 de diciembre de 2026.']
   }
 ];
 
@@ -83,8 +83,8 @@ const EN: SeccionLegal[] = [
   {
     titulo: '1. Data controller',
     parrafos: [
-      '[RESPONSABLE], located at [DOMICILIO], is the controller of your personal data under Mexico’s Federal Law on Protection of Personal Data Held by Private Parties (LFPDPPP), its Regulations and applicable guidelines.',
-      'Privacy contact: [CORREO DE CONTACTO].'
+      'Francisco Almaraz Ocelo (A.N.A.H.I.), located at Domicilio conocido s/n, Barrio Bajo, Santa María Mazatla, Municipio de Jilotzingo, Estado de México, C.P. 54570 (cerca del Centro de Fe) (phone +52 720 437 9680, https://anahi-green.vercel.app) is the controller of your personal data under Mexico’s Federal Law on Protection of Personal Data Held by Private Parties (LFPDPPP), its Regulations and applicable guidelines.',
+      'Privacy contact: anahi.conecta.tecnologia@gmail.com.'
     ]
   },
   {
@@ -112,7 +112,7 @@ const EN: SeccionLegal[] = [
   {
     titulo: '4. Secondary purposes',
     parrafos: [
-      'Improving the platform with aggregated statistics and sending service notices. You may object to secondary purposes by writing to [CORREO DE CONTACTO]; this does not affect the service.'
+      'Improving the platform with aggregated statistics and sending service notices. You may object to secondary purposes by writing to anahi.conecta.tecnologia@gmail.com; this does not affect the service.'
     ]
   },
   {
@@ -128,14 +128,14 @@ const EN: SeccionLegal[] = [
     titulo: '6. ARCO rights and withdrawal of consent',
     parrafos: [
       'You have the right to Access, Rectify, Cancel or Oppose the processing of your data (ARCO rights), and to withdraw consent and limit the use or disclosure of your data.',
-      'To exercise them, email [CORREO DE CONTACTO] with your name, account email, the right you wish to exercise and a clear description of your request. We will reply within the legal deadlines.',
+      'To exercise them, email anahi.conecta.tecnologia@gmail.com with your name, account email, the right you wish to exercise and a clear description of your request. We will reply within the legal deadlines.',
       'You can delete your account at any time from Profile → Delete account.'
     ]
   },
   {
     titulo: '7. Minors',
     parrafos: [
-      'We ask whether you are of legal age. If you are a minor you can keep using the lab; we keep that answer to care for your experience. We recommend the support of a parent or guardian, who may exercise ARCO rights on your behalf by writing to [CORREO DE CONTACTO].'
+      'We ask whether you are of legal age. If you are a minor you can keep using the lab; we keep that answer to care for your experience. We recommend the support of a parent or guardian, who may exercise ARCO rights on your behalf by writing to anahi.conecta.tecnologia@gmail.com.'
     ]
   },
   {
@@ -152,7 +152,7 @@ const EN: SeccionLegal[] = [
   },
   {
     titulo: '10. Changes to this notice',
-    parrafos: ['Any change will be posted on this page. Last updated: [FECHA].']
+    parrafos: ['Any change will be posted on this page. Last updated: December 30, 2026.']
   }
 ];
 

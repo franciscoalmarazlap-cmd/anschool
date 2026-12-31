@@ -6,7 +6,7 @@ const ES: SeccionLegal[] = [
   {
     titulo: '1. Quiénes somos y aceptación',
     parrafos: [
-      'Anschool es un laboratorio de aprendizaje operado por [RESPONSABLE], con domicilio en [DOMICILIO]. Al crear una cuenta o usar el servicio aceptas estos Términos y el Aviso de Privacidad. Contacto: [CORREO DE CONTACTO].'
+      'Anschool es un laboratorio de aprendizaje operado por Francisco Almaraz Ocelo (A.N.A.H.I.). Domicilio: conocido s/n, Barrio Bajo, Santa María Mazatla, Municipio de Jilotzingo, Estado de México, C.P. 54570 (cerca del Centro de Fe). Al crear una cuenta o usar el servicio aceptas estos Términos y el Aviso de Privacidad. Contacto: anahi.conecta.tecnologia@gmail.com · +52 720 437 9680 · https://anahi-green.vercel.app'
     ]
   },
   {
@@ -14,7 +14,7 @@ const ES: SeccionLegal[] = [
     items: [
       'Anschool ofrece un tutor con inteligencia artificial, prácticas, juegos y seguimiento con fines educativos.',
       'Puedes usar muchas funciones como invitado; algunas (ligas, vinculación, sincronización) requieren cuenta.',
-      'Si eres menor de edad puedes usar el laboratorio; te recomendamos hacerlo con el acompañamiento de tu madre, padre o tutor.'
+      'La edad mínima es de 13 años. Si eres menor de edad puedes usar el laboratorio; te recomendamos hacerlo con el acompañamiento de tu madre, padre o tutor.'
     ]
   },
   {
@@ -42,25 +42,25 @@ const ES: SeccionLegal[] = [
   {
     titulo: '6. Almaraz Academy, premios y calificaciones',
     parrafos: [
-      'Si vinculas tu cuenta, compartimos con Almaraz Academy el estado y calificación de tus prácticas y los premios semanales. Los premios, cupones y reglas de competencia se rigen por las bases que [RESPONSABLE] publique y pueden cambiar con aviso.'
+      'Si vinculas tu cuenta, compartimos con Almaraz Academy el estado y calificación de tus prácticas y los premios semanales. Los premios, cupones y reglas de competencia se rigen por las bases que A.N.A.H.I. publique y pueden cambiar con aviso.'
     ]
   },
   {
     titulo: '7. Propiedad intelectual',
     parrafos: [
-      'El software, diseño y contenidos de Anschool pertenecen a [RESPONSABLE] o a sus licenciantes. Conservas los derechos sobre el contenido que creas y nos otorgas una licencia limitada para procesarlo y mostrarlo con el fin de prestarte el servicio.'
+      'El software, diseño y contenidos de Anschool pertenecen a A.N.A.H.I. o a sus licenciantes. Conservas los derechos sobre el contenido que creas y nos otorgas una licencia limitada para procesarlo y mostrarlo con el fin de prestarte el servicio.'
     ]
   },
   {
     titulo: '8. Limitación de responsabilidad',
     parrafos: [
-      'El servicio se ofrece “tal cual”, sin garantía de disponibilidad continua. En la medida permitida por la ley, [RESPONSABLE] no responde por daños indirectos derivados del uso del servicio o de errores de la IA.'
+      'El servicio se ofrece “tal cual”, sin garantía de disponibilidad continua. En la medida permitida por la ley, A.N.A.H.I. no responde por daños indirectos derivados del uso del servicio o de errores de la IA.'
     ]
   },
   {
     titulo: '9. Cambios y ley aplicable',
     parrafos: [
-      'Podemos actualizar estos Términos y lo publicaremos aquí. Se rigen por las leyes de México; para su interpretación las partes se someten a los tribunales de [JURISDICCIÓN]. Última actualización: [FECHA].'
+      'Podemos actualizar estos Términos y lo publicaremos aquí. Se rigen por las leyes de México; para su interpretación las partes se someten a los tribunales competentes de México. Última actualización: 30 de diciembre de 2026.'
     ]
   }
 ];
@@ -69,7 +69,7 @@ const EN: SeccionLegal[] = [
   {
     titulo: '1. Who we are and acceptance',
     parrafos: [
-      'Anschool is a learning lab operated by [RESPONSABLE], located at [DOMICILIO]. By creating an account or using the service you accept these Terms and the Privacy Notice. Contact: [CORREO DE CONTACTO].'
+      'Anschool is a learning lab operated by Francisco Almaraz Ocelo (A.N.A.H.I.). Address: Domicilio conocido s/n, Barrio Bajo, Santa María Mazatla, Municipio de Jilotzingo, Estado de México, C.P. 54570 (cerca del Centro de Fe). By creating an account or using the service you accept these Terms and the Privacy Notice. Contact: anahi.conecta.tecnologia@gmail.com · +52 720 437 9680 · https://anahi-green.vercel.app'
     ]
   },
   {
@@ -105,25 +105,25 @@ const EN: SeccionLegal[] = [
   {
     titulo: '6. Almaraz Academy, rewards and grades',
     parrafos: [
-      'If you link your account, we share with Almaraz Academy the status and grade of your practices and weekly rewards. Rewards, coupons and competition rules follow the terms [RESPONSABLE] publishes and may change with notice.'
+      'If you link your account, we share with Almaraz Academy the status and grade of your practices and weekly rewards. Rewards, coupons and competition rules follow the terms A.N.A.H.I. publishes and may change with notice.'
     ]
   },
   {
     titulo: '7. Intellectual property',
     parrafos: [
-      'Anschool’s software, design and content belong to [RESPONSABLE] or its licensors. You keep the rights to content you create and grant us a limited license to process and display it to provide the service.'
+      'Anschool’s software, design and content belong to A.N.A.H.I. or its licensors. You keep the rights to content you create and grant us a limited license to process and display it to provide the service.'
     ]
   },
   {
     titulo: '8. Limitation of liability',
     parrafos: [
-      'The service is provided “as is” with no guarantee of continuous availability. To the extent permitted by law, [RESPONSABLE] is not liable for indirect damages arising from use of the service or AI errors.'
+      'The service is provided “as is” with no guarantee of continuous availability. To the extent permitted by law, A.N.A.H.I. is not liable for indirect damages arising from use of the service or AI errors.'
     ]
   },
   {
     titulo: '9. Changes and governing law',
     parrafos: [
-      'We may update these Terms and will post them here. They are governed by the laws of Mexico; for their interpretation the parties submit to the courts of [JURISDICCIÓN]. Last updated: [FECHA].'
+      'We may update these Terms and will post them here. They are governed by the laws of Mexico; for their interpretation the parties submit to the competent courts of Mexico. Last updated: December 30, 2026.'
     ]
   }
 ];
